@@ -1,4 +1,4 @@
-﻿namespace CsharpGalexy.LibraryExtention.Helpers.Json;
+﻿namespace Common.Framework.Helpers.JsonHelpers;
 
 /// <summary>
 /// Provides helper methods for JSON serialization, deserialization,

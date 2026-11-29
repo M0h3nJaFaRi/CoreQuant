@@ -18,4 +18,12 @@
     <Folder Include="Extentions\Enums\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="Helpers\CurrencyHelpers\Data\default-currencies.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CoreQuant.Commen.UnitTests" />
+  </ItemGroup>
+
 </Project>

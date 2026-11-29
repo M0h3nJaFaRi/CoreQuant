@@ -1,4 +1,4 @@
-namespace CsharpGalexy.LibraryExtention.Helpers.Xml;
+namespace Common.Framework.Helpers.XmlHelpers;
 
 /// <summary>
 /// Provides XML parsing, formatting, validation, querying, and manipulation utilities.

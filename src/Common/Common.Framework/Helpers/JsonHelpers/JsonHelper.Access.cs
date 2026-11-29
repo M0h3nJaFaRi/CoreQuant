@@ -1,7 +1,7 @@
 ﻿using System.Text.Json;
 using System.Text.Json.Nodes;
 
-namespace CsharpGalexy.LibraryExtention.Helpers.Json;
+namespace Common.Framework.Helpers.JsonHelpers;
 public static partial class JsonHelper
 {
     /// <summary>
