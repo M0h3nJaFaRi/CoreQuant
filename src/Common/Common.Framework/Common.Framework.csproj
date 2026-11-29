@@ -13,4 +13,9 @@
     </PackageReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Extentions\Currency\" />
+    <Folder Include="Extentions\Enums\" />
+  </ItemGroup>
+
 </Project>
