@@ -1,0 +1,20 @@
+[
+  {
+    "CountryName": "Iran",
+    "CurrencyCode": "IRR",
+    "CurrencyName": "Iranian Rial",
+    "Symbol": "﷼"
+  },
+  {
+    "CountryName": "United States",
+    "CurrencyCode": "USD",
+    "CurrencyName": "United States Dollar",
+    "Symbol": "$"
+  },
+  {
+    "CountryName": "Germany",
+    "CurrencyCode": "EUR",
+    "CurrencyName": "Euro",
+    "Symbol": "€"
+  }
+]
